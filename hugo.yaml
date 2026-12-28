@@ -26,6 +26,8 @@ module:
   imports:
     - path: github.com/hugo-themes/nerdy
   mounts:
+    - source: assets
+      target: assets
     - source: content
       target: content
     - source: data

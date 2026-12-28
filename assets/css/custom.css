@@ -1,0 +1,5 @@
+/* Fix @tailwindcss/typography inline code backticks overriding the theme's .nerdy-prose rule */
+.nerdy-prose.prose :where(code):not(:where([class~="not-prose"], [class~="not-prose"] *))::before,
+.nerdy-prose.prose :where(code):not(:where([class~="not-prose"], [class~="not-prose"] *))::after {
+  content: none;
+}

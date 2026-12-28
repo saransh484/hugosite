@@ -5,6 +5,7 @@ quick: true
 weight: 10
 greeting: echo Heya!
 person_name: "Saransh"
+role: "DevOps Engineer"
 summary: I build reliable, automated infrastructure for modern applications.
 details:
   - My journey in DevOps started with a curiosity about what happens behind the

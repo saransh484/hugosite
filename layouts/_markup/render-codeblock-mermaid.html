@@ -1,0 +1,4 @@
+<div class="not-prose my-6 overflow-x-auto rounded-xl border border-slate-300/70 bg-white/95 p-4 dark:border-slate-700/80 dark:bg-slate-900/60">
+  <div class="mermaid m-0 flex justify-center border-0 bg-transparent p-0 text-center shadow-none" data-mermaid-source="{{ .Inner | base64Encode }}">{{ .Inner | htmlEscape | safeHTML }}</div>
+</div>
+{{ .Page.Store.Set "hasMermaid" true }}
